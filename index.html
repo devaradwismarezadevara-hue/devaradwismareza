@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Todo List</h1>
+
+    <section class="todo-form">
+      <input id="taskInput" type="text" placeholder="Add a todo..." />
+      <input id="dateInput" type="date" />
+      <button id="addBtn" title="Add task">+</button>
+    </section>
+
+    <section class="controls">
+      <div class="left-controls">
+        <input id="searchInput" type="text" placeholder="Search task..." />
+        <select id="statusFilter">
+          <option value="all">All</option>
+          <option value="pending">Pending</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button id="filterBtn">FILTER</button>
+      </div>
+      <div class="right-controls">
+        <button id="deleteAllBtn" class="danger">DELETE ALL</button>
+      </div>
+    </section>
+
+    <section class="todo-list">
+      <table>
+        <thead>
+          <tr>
+            <th>TASK</th>
+            <th>DUE DATE</th>
+            <th>STATUS</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody id="tasksTableBody">
+          <tr class="empty-row"><td colspan="4">No task found</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
